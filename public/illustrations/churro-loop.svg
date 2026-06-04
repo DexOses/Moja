@@ -1,0 +1,42 @@
+<svg width="260" height="260" viewBox="0 0 260 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="loopBody" x1="61" y1="67" x2="196" y2="193" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F2D0AB"/>
+      <stop offset="0.45" stop-color="#D99D67"/>
+      <stop offset="1" stop-color="#A56339"/>
+    </linearGradient>
+    <linearGradient id="loopHighlight" x1="77" y1="73" x2="163" y2="148" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF1DE" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#FFF1DE" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="loopShadow" x="24" y="24" width="212" height="212" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="12"/>
+      <feGaussianBlur stdDeviation="10"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.08 0 0 0 0 0.05 0 0 0 0 0.03 0 0 0 0.3 0"/>
+      <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1_2"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1_2" result="shape"/>
+    </filter>
+    <clipPath id="loopClip">
+      <path d="M130 53C173 53 207 87 207 129C207 172 173 206 130 206C87 206 53 172 53 129C53 98 71 72 99 60C109 55 120 53 130 53ZM130 88C108 88 90 106 90 128C90 151 108 169 130 169C153 169 171 151 171 128C171 106 153 88 130 88Z"/>
+    </clipPath>
+  </defs>
+  <g filter="url(#loopShadow)">
+    <path d="M130 53C173 53 207 87 207 129C207 172 173 206 130 206C87 206 53 172 53 129C53 98 71 72 99 60C109 55 120 53 130 53ZM130 88C108 88 90 106 90 128C90 151 108 169 130 169C153 169 171 151 171 128C171 106 153 88 130 88Z" fill="url(#loopBody)"/>
+    <g clip-path="url(#loopClip)" opacity="0.7">
+      <path d="M66 180L151 50" stroke="#8E522B" stroke-width="9" stroke-linecap="round"/>
+      <path d="M79 189L164 59" stroke="#8E522B" stroke-width="9" stroke-linecap="round"/>
+      <path d="M92 197L177 67" stroke="#8E522B" stroke-width="9" stroke-linecap="round"/>
+      <path d="M105 204L190 75" stroke="#8E522B" stroke-width="9" stroke-linecap="round"/>
+      <path d="M118 210L203 83" stroke="#8E522B" stroke-width="9" stroke-linecap="round"/>
+      <path d="M131 214L216 89" stroke="#8E522B" stroke-width="9" stroke-linecap="round"/>
+      <path d="M52 164L137 35" stroke="#8E522B" stroke-width="9" stroke-linecap="round"/>
+    </g>
+    <path d="M104 67C142 62 181 82 193 116" stroke="url(#loopHighlight)" stroke-width="11" stroke-linecap="round"/>
+    <path d="M75 133C79 165 103 190 136 192" stroke="#6C3E21" stroke-opacity="0.34" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="95" cy="82" r="3" fill="#FFF1DD" fill-opacity="0.68"/>
+    <circle cx="173" cy="91" r="2.6" fill="#FFF1DD" fill-opacity="0.55"/>
+    <circle cx="165" cy="178" r="2.8" fill="#FFF1DD" fill-opacity="0.58"/>
+  </g>
+</svg>

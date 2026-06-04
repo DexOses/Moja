@@ -1,0 +1,7 @@
+@font-face {
+  font-family: "Editorial New";
+  src: local("Editorial New"), local("PPEditorialNew-Regular");
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+}

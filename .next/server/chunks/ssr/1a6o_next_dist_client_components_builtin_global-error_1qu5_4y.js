@@ -1,0 +1,3 @@
+module.exports=[74251,(a,b,c)=>{let{createClientModuleProxy:d}=a.r(42644);a.n(d("[project]/node_modules/.pnpm/next@16.2.7_@babel+core@7.2_9573ee0d5b7f56f868b460ff149d1f33/node_modules/next/dist/client/components/builtin/global-error.js <module evaluation>"))},80931,(a,b,c)=>{let{createClientModuleProxy:d}=a.r(42644);a.n(d("[project]/node_modules/.pnpm/next@16.2.7_@babel+core@7.2_9573ee0d5b7f56f868b460ff149d1f33/node_modules/next/dist/client/components/builtin/global-error.js"))},12805,a=>{"use strict";a.i(74251);var b=a.i(80931);a.n(b)},90975,a=>{a.n(a.i(12805))}];
+
+//# sourceMappingURL=1a6o_next_dist_client_components_builtin_global-error_1qu5_4y.js.map

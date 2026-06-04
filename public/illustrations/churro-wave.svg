@@ -1,0 +1,50 @@
+<svg width="520" height="180" viewBox="0 0 520 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="waveBody" x1="70" y1="55" x2="442" y2="139" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F3D2AE"/>
+      <stop offset="0.4" stop-color="#D89E67"/>
+      <stop offset="1" stop-color="#A76437"/>
+    </linearGradient>
+    <linearGradient id="waveHighlight" x1="90" y1="52" x2="350" y2="121" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF2E2" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#FFF2E2" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="waveShadow" x="12" y="18" width="496" height="144" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="12"/>
+      <feGaussianBlur stdDeviation="12"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.08 0 0 0 0 0.04 0 0 0 0 0.02 0 0 0 0.3 0"/>
+      <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1_1"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1_1" result="shape"/>
+    </filter>
+    <clipPath id="waveClip">
+      <path d="M57 98C91 62 126 50 163 54C198 57 227 84 261 92C296 101 332 90 366 74C398 60 431 55 463 66C445 93 425 111 399 120C365 133 333 133 295 126C254 118 223 103 184 104C140 105 101 120 67 118C54 117 43 112 57 98Z"/>
+    </clipPath>
+  </defs>
+  <g filter="url(#waveShadow)">
+    <path d="M57 98C91 62 126 50 163 54C198 57 227 84 261 92C296 101 332 90 366 74C398 60 431 55 463 66C445 93 425 111 399 120C365 133 333 133 295 126C254 118 223 103 184 104C140 105 101 120 67 118C54 117 43 112 57 98Z" fill="url(#waveBody)"/>
+    <g clip-path="url(#waveClip)" opacity="0.7">
+      <path d="M72 120L122 47" stroke="#8E522B" stroke-width="10" stroke-linecap="round"/>
+      <path d="M97 125L147 52" stroke="#8E522B" stroke-width="10" stroke-linecap="round"/>
+      <path d="M122 128L172 55" stroke="#8E522B" stroke-width="10" stroke-linecap="round"/>
+      <path d="M147 128L197 56" stroke="#8E522B" stroke-width="10" stroke-linecap="round"/>
+      <path d="M172 127L222 57" stroke="#8E522B" stroke-width="10" stroke-linecap="round"/>
+      <path d="M197 126L247 58" stroke="#8E522B" stroke-width="10" stroke-linecap="round"/>
+      <path d="M222 124L272 60" stroke="#8E522B" stroke-width="10" stroke-linecap="round"/>
+      <path d="M247 121L297 61" stroke="#8E522B" stroke-width="10" stroke-linecap="round"/>
+      <path d="M272 117L322 62" stroke="#8E522B" stroke-width="10" stroke-linecap="round"/>
+      <path d="M297 111L347 62" stroke="#8E522B" stroke-width="10" stroke-linecap="round"/>
+      <path d="M322 105L372 63" stroke="#8E522B" stroke-width="10" stroke-linecap="round"/>
+      <path d="M347 98L397 64" stroke="#8E522B" stroke-width="10" stroke-linecap="round"/>
+      <path d="M372 92L422 65" stroke="#8E522B" stroke-width="10" stroke-linecap="round"/>
+      <path d="M397 86L447 66" stroke="#8E522B" stroke-width="10" stroke-linecap="round"/>
+    </g>
+    <path d="M82 92C121 61 160 55 197 66C226 75 243 88 267 95C300 104 335 96 370 78C395 65 419 61 440 66" stroke="url(#waveHighlight)" stroke-width="12" stroke-linecap="round"/>
+    <path d="M70 114C98 118 133 109 172 105C220 101 252 118 293 124C334 129 372 126 404 113" stroke="#6C3E21" stroke-opacity="0.35" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="159" cy="58" r="3" fill="#FFF1DD" fill-opacity="0.72"/>
+    <circle cx="173" cy="61" r="2.4" fill="#FFF1DD" fill-opacity="0.62"/>
+    <circle cx="329" cy="68" r="2.4" fill="#FFF1DD" fill-opacity="0.58"/>
+    <circle cx="346" cy="66" r="3" fill="#FFF1DD" fill-opacity="0.64"/>
+  </g>
+</svg>
